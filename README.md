@@ -1,3 +1,5 @@
+[Current release notes and update guidance](RELEASE_NOTES.md)
+
 # Page Notes for KOReader
 
 Add text notes and stickers to book pages using touch controls. This is **seshakiran’s personal fork** of [toastiez/pagenotes.koplugin](https://github.com/toastiez/pagenotes.koplugin).
