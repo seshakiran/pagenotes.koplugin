@@ -1,4 +1,10 @@
-[Current release notes and update guidance](RELEASE_NOTES.md)
+<!-- plugin-news -->
+## What’s new in Page Notes · upstream snapshot 5876d17
+
+This fork documents installation and usage of the original plugin and sticker packs. No separate plugin build was published.
+
+[Changelog](CHANGELOG.md) · [Release details](RELEASE_NOTES.md) · [Setup and update notes](RELEASE_NOTES.md)
+<!-- /plugin-news -->
 
 # Page Notes for KOReader
 
